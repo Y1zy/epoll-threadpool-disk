@@ -1,0 +1,1 @@
+﻿C:\Users\Ylzy\Desktop\NetDisk-main.1\NetDisk-main\Client\DiskClient.vcxproj(50,5): error MSB4019: 找不到导入的项目“C:\Users\Ylzy\Desktop\NetDisk-main.1\NetDisk-main\Client\QtMsBuild\Qt.props”。请确认 Import 声明“$(QtMsBuild)\Qt.props”中计算结果为“C:\Users\Ylzy\Desktop\NetDisk-main.1\NetDisk-main\Client\QtMsBuild\Qt.props”的表达式正确无误且该文件位于磁盘上。

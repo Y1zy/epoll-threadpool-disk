@@ -1,0 +1,404 @@
+/* ==================== 全局样式 ==================== */
+* {
+    font-family: "Microsoft YaHei", "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
+    color: #1a1a1a;
+}
+
+QMainWindow, QDialog, QWidget {
+    background-color: #d4e8f5;
+}
+
+/* ==================== 主窗口样式 ==================== */
+DiskClientClass {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #c5e0f5, stop:1 #b8d8f0);
+}
+
+/* 侧边栏菜单 */
+#widget {
+    background-color: #e8f4fc;
+    border-radius: 16px;
+    margin: 10px 0 10px 10px;
+    border: 1px solid #b0d0e8;
+}
+
+/* 菜单按钮 */
+#widget QPushButton {
+    border: none;
+    border-radius: 16px;
+    background-color: transparent;
+    min-width: 70px;
+    min-height: 70px;
+    margin: 5px;
+}
+
+#widget QPushButton:hover {
+    background-color: #cce4f5;
+}
+
+#widget QPushButton:pressed {
+    background-color: #b0d4ec;
+}
+
+/* 菜单标签 */
+#widget QLabel {
+    color: #1a1a1a;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: -5px;
+    margin-bottom: 8px;
+}
+
+/* 活跃菜单项效果 */
+#widget QPushButton:checked {
+    background-color: #7ab8dc;
+}
+
+/* ==================== 中央内容区 ==================== */
+QStackedWidget {
+    background-color: transparent;
+}
+
+/* ==================== 文件视图区域样式 ==================== */
+FileSystemViewClass {
+    background-color: #e8f4fc;
+    border-radius: 16px;
+    margin: 10px 10px 10px 0;
+}
+
+/* 文件列表样式 */
+FileSystemViewClass QListView,
+FileSystemViewClass QTreeView {
+    background-color: #f0f8ff;
+    border: 1px solid #c0d8ec;
+    border-radius: 12px;
+    padding: 5px;
+    outline: none;
+}
+
+FileSystemViewClass QListView::item,
+FileSystemViewClass QTreeView::item {
+    padding: 8px;
+    border-radius: 8px;
+    margin: 2px;
+    color: #1a1a1a;
+}
+
+FileSystemViewClass QListView::item:hover,
+FileSystemViewClass QTreeView::item:hover {
+    background-color: #d4e8f5;
+}
+
+FileSystemViewClass QListView::item:selected,
+FileSystemViewClass QTreeView::item:selected {
+    background-color: #7ab8dc;
+    color: #1a1a1a;
+}
+
+/* ==================== 传输页面样式 ==================== */
+#two {
+    background-color: #e8f4fc;
+    border-radius: 16px;
+    margin: 10px 10px 10px 0;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    width: 8px;
+    background-color: #c8dce8;
+    border-radius: 4px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #90b0c8;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #70a0c0;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* ==================== 登录对话框样式 ==================== */
+LoginClass {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+        stop:0 #7ab8dc, stop:1 #5a9bc4);
+    border-radius: 20px;
+}
+
+LoginClass QLabel#label {
+    color: #1a1a1a;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 30px 0 20px 0;
+}
+
+LoginClass QLabel:not(#label) {
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+LoginClass QLineEdit {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid #8ab8d8;
+    border-radius: 25px;
+    padding: 12px 18px;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+LoginClass QLineEdit:focus {
+    border-color: #4a8ab8;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+LoginClass QLineEdit::placeholder {
+    color: #5a7a90;
+}
+
+LoginClass QPushButton {
+    background-color: #e8f4fc;
+    color: #1a1a1a;
+    border: 1px solid #8ab8d8;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 80px;
+}
+
+LoginClass QPushButton:hover {
+    background-color: #d4e8f5;
+    border-color: #6aa8cc;
+}
+
+LoginClass QPushButton:pressed {
+    background-color: #c0dcec;
+}
+
+/* ==================== 进度条对话框样式 ==================== */
+TProgressClass {
+    background-color: #e8f4fc;
+    border: 1px solid #b0d0e8;
+    border-radius: 12px;
+}
+
+TProgressClass QLabel {
+    color: #1a1a1a;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+TProgressClass QProgressBar {
+    background-color: #d0e0ec;
+    border: none;
+    border-radius: 10px;
+    height: 24px;
+    text-align: center;
+    color: #1a1a1a;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+TProgressClass QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #7ab8dc, stop:1 #5a9bc4);
+    border-radius: 10px;
+}
+
+TProgressClass QPushButton {
+    border: none;
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 6px;
+}
+
+TProgressClass QPushButton:hover {
+    background-color: #d0e0ec;
+}
+
+TProgressClass QPushButton:pressed {
+    background-color: #c0d4e4;
+}
+
+/* ==================== 用户信息对话框样式 ==================== */
+UserInfoWidgetClass {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+        stop:0 #e8f4fc, stop:1 #d4e8f5);
+    border-radius: 16px;
+    border: 1px solid #b0d0e8;
+}
+
+UserInfoWidgetClass QLabel {
+    color: #1a1a1a;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+UserInfoWidgetClass QLineEdit {
+    background-color: #f0f8ff;
+    border: 1px solid #c0d8ec;
+    border-radius: 10px;
+    padding: 8px 12px;
+    color: #1a1a1a;
+    font-size: 13px;
+}
+
+UserInfoWidgetClass QLineEdit:focus {
+    border-color: #7ab8dc;
+    background-color: white;
+}
+
+UserInfoWidgetClass QLineEdit:read-only {
+    background-color: #dce8f0;
+    color: #3a5a70;
+}
+
+UserInfoWidgetClass QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #7ab8dc, stop:1 #5a9bc4);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+UserInfoWidgetClass QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #6aa8cc, stop:1 #4a8ab8);
+}
+
+UserInfoWidgetClass QPushButton:pressed {
+    background: #4a8ab8;
+}
+
+/* ==================== 滚动条全局样式 ==================== */
+QScrollBar:horizontal {
+    height: 8px;
+    background-color: #c8dce8;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #90b0c8;
+    border-radius: 4px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #70a0c0;
+}
+
+/* ==================== 工具提示样式 ==================== */
+QToolTip {
+    background-color: #e8f4fc;
+    color: #1a1a1a;
+    border: 1px solid #b0d0e8;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 11px;
+}
+
+/* ==================== 菜单样式 ==================== */
+QMenu {
+    background-color: #e8f4fc;
+    border: 1px solid #b0d0e8;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+QMenu::item {
+    padding: 8px 25px 8px 20px;
+    border-radius: 6px;
+    margin: 2px;
+    color: #1a1a1a;
+}
+
+QMenu::item:selected {
+    background-color: #7ab8dc;
+    color: #1a1a1a;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #c0d8ec;
+    margin: 5px 10px;
+}
+
+/* ==================== 按钮通用样式 ==================== */
+QPushButton {
+    background-color: #d4e8f5;
+    color: #1a1a1a;
+    border: 1px solid #b0d0e8;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #c0dcec;
+    border-color: #90b8d8;
+}
+
+QPushButton:pressed {
+    background-color: #b0d0e4;
+}
+
+/* ==================== 输入框通用样式 ==================== */
+QLineEdit, QTextEdit {
+    background-color: #f0f8ff;
+    border: 1px solid #c0d8ec;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #1a1a1a;
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    border-color: #7ab8dc;
+    background-color: white;
+}
+
+/* ==================== 表格视图样式 ==================== */
+QTableView, QListWidget {
+    background-color: #f0f8ff;
+    border: 1px solid #c0d8ec;
+    border-radius: 8px;
+    color: #1a1a1a;
+}
+
+QTableView::item:selected, QListWidget::item:selected {
+    background-color: #7ab8dc;
+    color: #1a1a1a;
+}
+
+/* ==================== 标签样式 ==================== */
+QLabel {
+    color: #1a1a1a;
+}
+
+/* ==================== 分组框样式 ==================== */
+QGroupBox {
+    border: 1px solid #b0d0e8;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding-top: 10px;
+    color: #1a1a1a;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 8px;
+}
